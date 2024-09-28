@@ -87,3 +87,32 @@ Horizontal scaling is ideal for handling increased workloads by distributing tas
 ---
 
 These points highlight the advantages of horizontal scaling, especially when building systems that need to be resilient, scalable, and cost-efficient.
+
+
+# When to Use Vertical Scaling
+
+Vertical scaling, or upgrading a single server's capacity, is ideal in scenarios where simplicity and consistency are key. Here are the main situations where it’s most appropriate:
+
+1. **Smaller Applications**  
+   - Best suited for simple applications with low to moderate traffic.
+   - Ideal when high availability or fault tolerance isn't critical.
+
+2. **Data Consistency**  
+   - Perfect for systems requiring strict data consistency.
+   - Avoids the complexity of replication and synchronization.
+
+3. **Cost Efficiency**  
+   - More affordable for handling lower traffic levels.
+   - Eliminates the need for multiple servers and load balancers.
+
+4. **Simpler Architecture**  
+   - Works well for systems that don’t need distributed computing.
+   - Easier to manage with fewer moving parts.
+
+5. **Hardware Scalability**  
+   - Useful when hardware upgrades (CPU, RAM) can accommodate increased demands.
+   - Avoids the need for system restructuring while increasing capacity.
+
+---
+
+These scenarios highlight when vertical scaling is a practical, cost-effective option for smaller applications that emphasize simplicity and data integrity.
