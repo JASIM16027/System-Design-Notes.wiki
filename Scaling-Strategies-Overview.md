@@ -54,6 +54,8 @@ This document serves as a foundational guide to understanding the basic differen
 
 # When to Use Horizontal Scaling
 
+![image](https://github.com/user-attachments/assets/fd75c226-0f2e-4917-a2e1-961b4b762c3e)
+
 Horizontal scaling is ideal for handling increased workloads by distributing tasks across multiple servers. Here are key scenarios where it should be used:
 
 1. **High Availability**  
@@ -90,6 +92,8 @@ These points highlight the advantages of horizontal scaling, especially when bui
 
 
 # When to Use Vertical Scaling
+
+![image](https://github.com/user-attachments/assets/be2a5fd8-3491-42eb-b400-562aaf59ea01)
 
 Vertical scaling, or upgrading a single server's capacity, is ideal in scenarios where simplicity and consistency are key. Here are the main situations where it’s most appropriate:
 
