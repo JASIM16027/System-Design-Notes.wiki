@@ -50,3 +50,40 @@ The choice between horizontal and vertical scaling depends on your application's
 ---
 
 This document serves as a foundational guide to understanding the basic differences between horizontal and vertical scaling. Make an informed decision based on your project requirements and resource availability.
+
+
+# When to Use Horizontal Scaling
+
+Horizontal scaling is ideal for handling increased workloads by distributing tasks across multiple servers. Here are key scenarios where it should be used:
+
+1. **High Availability**  
+   - Ensures continuous uptime by distributing traffic across multiple servers.
+   - Reduces the risk of bottlenecks during high traffic periods.
+
+2. **Fault Tolerance**  
+   - Eliminates single points of failure by redirecting traffic to healthy servers.
+   - Keeps the system operational even if individual servers fail.
+
+3. **Scalability**  
+   - Provides a cost-effective solution for long-term growth by adding more servers.
+   - Seamlessly manages increasing workloads without impacting performance.
+
+4. **Distributed Systems**  
+   - Enhances performance for geographically distributed applications by placing resources closer to users.
+   - Spreads computational tasks across multiple servers, improving efficiency.
+
+5. **Load Distribution**  
+   - Distributes traffic evenly across servers to avoid overwhelming any single machine.
+   - Maintains consistent performance as user demand increases.
+
+6. **Cost Efficiency**  
+   - Allows the addition of commodity hardware, avoiding the need for expensive, high-performance servers.
+   - Ideal for cloud environments where resources can be provisioned as needed.
+
+7. **Flexibility**  
+   - Offers the ability to scale specific components independently (e.g., web servers vs. database servers).
+   - Optimizes resource allocation without overcommitting to a single server.
+
+---
+
+These points highlight the advantages of horizontal scaling, especially when building systems that need to be resilient, scalable, and cost-efficient.
